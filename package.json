@@ -1,0 +1,49 @@
+{
+  "name": "document-parser-interview",
+  "version": "1.0.0",
+  "description": "Live coding interview: Document Parser implementations with legacy Node.js 16",
+  "main": "src/index.js",
+  "engines": {
+    "node": "16.x"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "server": "node server.js",
+    "server:dev": "nodemon server.js"
+  },
+  "keywords": [
+    "document-parser",
+    "adobe",
+    "google",
+    "sharepoint",
+    "microsoft-graph"
+  ],
+  "author": "Interview Setup",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "stream": "^0.0.2",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express-rate-limit": "^6.6.0"
+  },
+  "devDependencies": {
+    "jest": "^28.1.3",
+    "nodemon": "^2.0.20",
+    "@types/jest": "^28.1.8"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverage": true,
+    "coverageDirectory": "coverage",
+    "testMatch": [
+      "**/__tests__/**/*.js",
+      "**/?(*.)+(spec|test).js"
+    ]
+  }
+}
